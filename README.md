@@ -11,7 +11,7 @@ A hands-on 32-bit binary calculator built from classic logic gates turn the swit
 
 | |  |  |
 | :--- | :--- | :--- |
-| <p align="center"><img src="./Photos/overview.png" width="350" alt="32bit"></p> | <p align="center"><img src="./Photos/process.png" width="270" alt="schematic and Case"></p> | <p align="center"><img src="./Photos/results.png" width="220" alt="Full Build"></p> |
+| <p align="center"><img src="./Photos/overview.png" width="350" alt="32bit"></p> | <p align="center"><img src="./Photos/process.png" width="270" alt="schematic and Case"></p> | <p align="center"><img src="./Photos/result.png" width="220" alt="Full Build"></p> |
 | <p align="center"> Overview (What?) </p> | <p align="center"> Process (How?) </p> |  <p align="center"> Result </p>|
 | • **32-bit binary adder & subtractor** built on dual 9×15 cm prototype PCBs. | • Verified a **4-bit stage in Logisim first**, then cascaded 8 stages for 32-bit ripple-carry & `SUB` logic. | • Working 32-bit hardware adder/subtractor inside a custom 3D-printed case. |
 | • Uses **8x 74LS283** (4-bit adders) and **8x 74LS86** (quad XOR gates). | • Wired switches (`+5V`/`GND`/input) and soldered dual-board connections cleanly. | • Clean 33-LED output (32-bit result + final `Cout` indicator). |
