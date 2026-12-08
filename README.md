@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🔢 32-Bit Binary Adder & Subtractor
+# 32-Bit Binary Adder & Subtractor
 
 A hands-on 32-bit binary calculator built from classic logic gates turn the switches on or off to add and subtract binary numbers
 
